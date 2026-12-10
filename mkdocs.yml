@@ -1,5 +1,10 @@
 site_name: Cooking
 
+copyright: >-
+    &copy; 2021–2026 Lars Claussen.
+    <strong>Commercieel gebruik van teksten en foto's is verboden.</strong>
+    Licentie: <a href="/licentie/">CC BY-NC-SA 4.0</a>
+
 nav:
     - Das Kochbuch: 'index.md'
     - Soep:
