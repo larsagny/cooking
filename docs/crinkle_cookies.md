@@ -26,7 +26,7 @@ Een dag van tevoren boter, suiker een en snufje zout kloppen. Eieren een voor ee
 Pak twee lepels en schep kleine bolletjes deeg op een bord met poedersuiker. Erin rollen en op een bakblik met bakpapier leggen. Laat ca 3 cm afstand tussen de bollen. 
 
 
-![](assets/crinkle_cookies_rolling.jpg){ width="300" height="100" }
+<!-- ![](assets/crinkle_cookies_rolling.jpg){ width="300" height="100" } -->
 
 
 
