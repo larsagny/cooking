@@ -20,7 +20,7 @@ Dit is een samenvatting. De [volledige licentietekst](https://creativecommons.or
 
 ## AI-training en datamining
 
-Het is **niet** toegestaan om de teksten en foto's op deze site te gebruiken voor commerciële tekst- en datamining, waaronder het trainen van AI-modellen. Lars Claussen behoudt zich deze rechten uitdrukkelijk voor, op grond van artikel 15o van de Auteurswet en artikel 4, lid 3, van Richtlijn (EU) 2019/790. Dit voorbehoud staat ook in machineleesbare vorm in [robots.txt](/robots.txt).
+Het is **niet** toegestaan om de teksten en foto's op deze site te gebruiken voor commerciële tekst- en datamining, waaronder het trainen van AI-modellen. Lars Claussen behoudt zich deze rechten uitdrukkelijk voor, op grond van artikel 15o van de Auteurswet en artikel 4, lid 3, van Richtlijn (EU) 2019/790. Dit voorbehoud staat ook in machineleesbare vorm in [robots.txt](robots.txt).
 
 ## Materiaal van anderen
 
