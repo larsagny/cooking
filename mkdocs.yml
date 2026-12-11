@@ -38,6 +38,7 @@ nav:
 
 theme:
     name: material
+    language: nl
     logo: assets/rice_48.png
     favicon: assets/rice_24.png
     features:
@@ -53,23 +54,46 @@ repo_name:
 repo_url:
 docs_dir: docs
 
-# plugins:
-#   - search
-#   - i18n:
-#       default_language: en
-#       languages:
-#         de: Deutsch
-#       nav_translations:
-#         de:
-#           Soup: Suppe
-# extra:
-#   alternate:
-#     - name: English
-#       link: ./
-#       lang: en
-#     - name: Deutsch
-#       link: ./de/
-#       lang: de
+plugins:
+    - search
+    - i18n:
+        docs_structure: suffix
+        fallback_to_default: true
+        reconfigure_material: true
+        reconfigure_search: true
+        languages:
+            - locale: nl
+              default: true
+              name: Nederlands
+              build: true
+            - locale: de
+              name: Deutsch
+              build: true
+              site_name: Kochbuch
+              copyright: >-
+                  &copy; 2021–2026 Lars Claussen.
+                  <strong>Kommerzielle Nutzung von Texten und Fotos ist verboten.</strong>
+                  Lizenz: <a href="/de/licentie/">CC BY-NC-SA 4.0</a>
+              nav_translations:
+                  Soep: Suppen
+                  Tomatensoep: Tomatensuppe
+                  Al Forno: Al Forno
+                  Lasgane: Lasagne
+                  Pasta Spinazie: Pasta Spinat
+                  Aardappelen Gratin: Kartoffelgratin
+                  Rainers Focccacia: Rainers Focaccia
+                  Brood: Brot
+                  Oosters: Asiatisch
+                  Maleisische Nasi: Malaysisches Nasi
+                  Glasnoedelsalade: Glasnudelsalat
+                  Javaanse Bami: Javanisches Bami
+                  Crispy Chilli Olie: Crispy Chili Oil
+                  Zoet: Süßes
+                  Citroen Koekjes: Zitronenkekse
+                  Citroen Maanzaad Cake: Zitronen-Mohn-Kuchen
+                  Caramel Shortbread: Karamell-Shortbread
+                  Pompoentaart: Kürbiskuchen
+                  Chocolade Taart: Schokoladenkuchen
 
 markdown_extensions:
     - toc:
